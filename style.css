@@ -1,0 +1,167 @@
+main {
+    max-width: 1100px;
+    margin: auto;
+    padding: 30px 20px;
+    text-align: center;
+    background: rgba(10, 20, 50, 0.25);
+    border-radius: 12px;
+}
+
+body {
+    background: linear-gradient(to bottom, #050b1a, #0a1630, #050b14);
+    color: #e6eefc;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+}
+
+nav {
+    background-color: #070f22;
+    padding: 20px;
+    text-align: center;
+    border-bottom: 1px solid rgba(120, 160, 255, 0.15);
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-size: 16px;
+}
+
+nav a:hover {
+    color: #7fa7ff;
+}
+
+main {
+    max-width: 1100px;
+    margin: auto;
+    padding: 30px 20px;
+    text-align: center;
+}
+
+h1, h2 {
+    color: #dbe6ff;
+    letter-spacing: 2px;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+}
+
+.side-image {
+    width: 15%;
+}
+
+.side-image img {
+    width: 100%;
+}
+
+.albums {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+    margin-top: 20px;
+}
+
+.album {
+    width: 220px;
+    text-align: center;
+}
+
+.album img {
+    width: 100%;
+    border-radius: 10px;
+    transition: transform 0.3s ease;
+}
+
+.album img:hover {
+    transform: scale(1.05);
+}
+
+.bio-page {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    margin-top: 30px;
+    text-align: left;
+}
+
+.bio-page img {
+    width: 250px;
+    max-width: 100%;
+    border-radius: 10px;
+}
+
+ul {
+    list-style-position: inside;
+    margin-top: 20px;
+    line-height: 2;
+}
+
+a {
+    color: white;
+}
+
+a:hover {
+    opacity: 0.7;
+}
+
+footer {
+    margin-top: 40px;
+    padding: 20px;
+    background-color: #111;
+    text-align: center;
+}
+
+.album img {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.album img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 18px rgba(120, 170, 255, 0.35);
+}
+form {
+    max-width: 600px;
+    margin: 20px auto;
+    text-align: left;
+}
+
+form label {
+    display: block;
+    margin-bottom: 5px;
+    color: #dbe6ff;
+}
+
+form input,
+form textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid rgba(120, 160, 255, 0.3);
+    border-radius: 5px;
+    background-color: rgba(10, 20, 50, 0.4);
+    color: #e6eefc;
+    font-size: 16px;
+    box-sizing: border-box;
+}
+
+form textarea {
+    resize: vertical;
+}
+
+form input[type="submit"] {
+    background-color: #7fa7ff;
+    color: #050b1a;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s ease;
+}
+
+form input[type="submit"]:hover {
+    background-color: #a5c0ff;
+}
